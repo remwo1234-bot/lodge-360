@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="mr"><head><meta charset="utf-8"><title>REMWO 3D Design Studio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Walk inside a 13 room lodge before it is built. 3D, interior and BIM design by Akshay Ramesh Shingan, REMWO Infraprojects Pvt Ltd, Mumbai.">
+<meta property="og:title" content="REMWO 3D Design Studio: walk inside before it is built"><meta property="og:description" content="360° lodge tour and live BIM demonstration. REMWO Infraprojects Pvt Ltd, Mumbai."><meta property="og:url" content="https://3d.remwo.in/"><link rel="canonical" href="https://3d.remwo.in/"><meta property="og:type" content="website"><meta property="og:image" content="https://3d.remwo.in/og.jpg">
+<meta name="theme-color" content="#0f4a96"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<style>
+:root{color-scheme:light;--blue:#0f4a96;--blue2:#1757ac;--gold:#ffd84a;--ink:#16202b;--pt:env(safe-area-inset-top,0px);--pb:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:#1b1512;color:var(--ink);font:16px/1.5 "Nirmala UI","Noto Sans Devanagari",system-ui,sans-serif;overflow:hidden;overscroll-behavior:none;display:flex;flex-direction:column}
+button{font:inherit;color:inherit;border:0;cursor:pointer}a{color:inherit}[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{flex:none;background:linear-gradient(120deg,var(--blue),var(--blue2));color:#fff;padding:calc(6px + var(--pt)) max(10px,env(safe-area-inset-right,0px)) 0 max(10px,env(safe-area-inset-left,0px));box-shadow:0 2px 10px #0006;z-index:6}
+.r1{display:flex;align-items:center;gap:8px;height:42px}.r1 b{font-size:17px;font-weight:800;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.v{background:var(--gold);color:var(--ink);border-radius:6px;padding:0 7px;font-size:13px;font-weight:800;flex:none}
+.g{width:40px;height:36px;border-radius:10px;display:grid;place-items:center;font-size:14px;font-weight:800;color:var(--ink);background:linear-gradient(#ffe58a,#ffd84a 45%,#f2a600);box-shadow:inset 0 1px 0 #fff9,0 2px 5px #0006;flex:none;text-decoration:none}.g[aria-pressed=true]{box-shadow:0 0 0 2.5px #fff,0 2px 5px #0006}.g svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sp{margin-left:auto}nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}nav button{flex:none;min-height:44px;padding:0 13px;background:none;color:#dfe9f8;font-weight:600;border-radius:9px 9px 0 0}nav button[aria-selected=true]{background:#fff;color:var(--blue);font-weight:800}
+main{flex:1;position:relative;min-height:0;overflow:hidden}canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block;cursor:grab}
+#mk{position:absolute;inset:0;overflow:hidden;pointer-events:none}.hs{position:absolute;left:0;top:0;margin:-22px 0 0 -22px;min-width:44px;height:44px;background:none;display:flex;align-items:center;pointer-events:auto;will-change:transform;white-space:nowrap;font-weight:700;font-size:15px;color:#fff}
+.hs i{width:24px;height:24px;margin:10px;border-radius:50%;background:var(--gold);border:7px solid #f2a600;box-shadow:0 0 0 2px #fff,0 2px 8px #000a;flex:none}.hs span{background:#000b;border-radius:8px;padding:2px 9px}
+.ag{margin:0;transform-origin:0 0;padding:0;height:auto;min-width:0}.ag div{translate:-50% -100%;background:#fff;color:var(--ink);border-radius:10px;padding:4px 11px 7px;min-width:104px;text-align:left;font-size:14px;line-height:1.3;box-shadow:0 3px 12px #0009;border-top:5px solid var(--c)}.ag u{display:block;height:5px;border-radius:3px;background:#dde3ea;margin-top:3px;text-decoration:none;overflow:hidden}.ag u::after{content:"";display:block;height:100%;width:100%;background:var(--c);transform:scaleX(var(--p,0));transform-origin:0 0}
+.chips{position:absolute;left:0;right:0;bottom:0;display:flex;gap:7px;overflow-x:auto;padding:26px 12px calc(12px + var(--pb));scrollbar-width:none;z-index:3;background:linear-gradient(#0000,#000a)}.chip{flex:none;min-height:44px;padding:4px 14px;border-radius:12px;background:#fff;font-weight:600;box-shadow:0 2px 6px #0006;white-space:nowrap}.chip[aria-pressed=true]{background:linear-gradient(120deg,var(--blue),var(--blue2));color:#fff}
+#pn{position:absolute;left:14px;top:10px;color:#fff;font-size:20px;font-weight:800;line-height:1.25;text-shadow:0 1px 4px #000;z-index:3;max-width:calc(100% - 172px);pointer-events:none}#pn small{display:block;font-size:14px;font-weight:600}
+#mini{position:absolute;right:10px;top:10px;width:142px;background:#fffffff2;border-radius:12px;padding:6px;z-index:3;box-shadow:0 3px 12px #0007}#mini svg{display:block;width:100%}
+.card{position:absolute;left:12px;right:12px;max-width:430px;background:#fff;border-radius:16px;box-shadow:0 8px 28px #0008;z-index:4;padding:13px 48px 14px 16px;bottom:calc(76px + var(--pb));max-height:56%;overflow:auto}.card h2{margin:0;font-size:19px;line-height:1.25}.card p{margin:4px 0;font-size:15.5px}.card .x{position:absolute;right:2px;top:2px;width:44px;height:44px;background:none;font-size:24px}
+.act{display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(120deg,var(--blue),var(--blue2));color:#fff;border-radius:12px;min-height:46px;padding:4px 18px;font-weight:800;margin:8px 8px 0 0;text-decoration:none}.act.go{background:linear-gradient(#ffe58a,#ffd84a 45%,#f2a600);color:var(--ink)}
+#hint{position:absolute;left:50%;top:50%;translate:-50% -50%;background:#000b;color:#fff;border-radius:14px;padding:12px 18px;font-weight:700;text-align:center;z-index:4;pointer-events:none;max-width:84%}
+</style>
+<header><div class="r1"><b id="co">REMWO Infraprojects Pvt Ltd</b><span class="v">v1.0</span><button class="g sp" id="bGy" hidden aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="8" y="5" width="8" height="14" rx="2"/><path d="M4 9a9 9 0 0 0 0 6M20 9a9 9 0 0 1 0 6"/></svg></button><a class="g sp" id="bCall" href="tel:+917039799171" aria-label="Call"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a><button class="g" id="bL" aria-label="English">A</button></div><nav id="tabs" role="tablist"></nav></header>
+<main><canvas id="pc" aria-label="360"></canvas><div id="mk"></div><div id="pn"></div><div id="mini"></div>
+<style>
+#home{position:absolute;inset:0;z-index:4;overflow:auto;color:#fff;background:linear-gradient(90deg,#000b,#0003 75%);display:flex;flex-direction:column;justify-content:flex-end;padding:20px 20px calc(24px + var(--pb));pointer-events:none}#home>*{pointer-events:auto;max-width:640px}
+#home h1{font-size:clamp(32px,8.500vw,56px);line-height:1.12;margin:auto 0 8px;font-weight:800;text-wrap:balance;text-shadow:0 2px 12px #000a}#home p{margin:0 0 6px;font-size:17px;text-shadow:0 1px 5px #000}#home .by{font-size:16px}#home .by b{font-size:19px;color:var(--gold)}#home small{font-size:13px;opacity:.9;margin-top:14px;text-shadow:0 1px 4px #000}
+@media(max-width:700px){#home{background:linear-gradient(#0000 22%,#000b 60%)}.v{display:none}.r1 b{font-size:15.5px;white-space:normal}}
+</style>
+<section id="home"></section>
+<style>
+#bim{position:absolute;inset:0;background:linear-gradient(#0b1d33,#1c3b60);z-index:2}#bim canvas{z-index:0}#cur{position:absolute;inset:0;overflow:hidden;pointer-events:none}.cu{position:absolute;left:0;top:0;will-change:transform;font-size:13px;font-weight:700;color:#0b1d33;white-space:nowrap}.cu svg{width:18px;height:18px;display:block}.cu span{background:var(--c);border-radius:3px 9px 9px 9px;padding:1px 8px;margin-left:12px;display:inline-block;max-width:190px;overflow:hidden;text-overflow:ellipsis}
+#hud{position:absolute;left:12px;top:10px;color:#fff;z-index:2;pointer-events:none;max-width:calc(100% - 24px)}#hud b{font-size:30px;line-height:1;font-variant-numeric:tabular-nums}#hud div{font-size:15px}#hud small{font-size:13px;opacity:.85}
+#ctl{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:8px 12px calc(12px + var(--pb));background:linear-gradient(#0000,#000b 35%)}#ctl .row{display:flex;gap:10px;align-items:center}#ctl input{flex:1;height:44px;accent-color:var(--gold)}#ctl .g{width:48px;height:44px}
+#team{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding-bottom:6px}#team button{flex:none;min-height:44px;background:#ffffff1c;color:#fff;border-radius:11px;padding:3px 12px 6px;font-size:14px;font-weight:600;text-align:left;border-bottom:4px solid var(--c)}#team button[data-s="1"]{background:#fff;color:var(--ink)}#team button[data-s="2"]::after{content:" ✓"}
+#con{position:absolute;inset:0;overflow:auto;background:#fff;z-index:4;padding:26px 20px calc(40px + var(--pb))}#con>div{max-width:760px;margin:auto}#con h2{font-size:30px;line-height:1.15;margin:0 0 4px}#con h3{font-size:19px;margin:26px 0 6px}#con ul{margin:0;padding-left:20px}#con li{margin:4px 0}#con .ph{font-size:26px;font-weight:800;color:var(--blue);text-decoration:none;display:inline-block;min-height:44px}#con small{color:#4a5663;font-size:14px;display:block;margin-top:26px}
+</style>
+<section id="bim" hidden><canvas id="bc" aria-label="BIM"></canvas><div id="cur"></div><div id="hud"><b id="pct">0%</b><div id="wk"></div><small id="dm"></small></div><div id="ctl"><div id="team"></div><div class="row"><button class="g" id="bPl" aria-label="Play"></button><input type="range" id="tl" min="0" max="1000" value="0" aria-label="Timeline"><button class="g" id="bSp">1x</button></div></div></section>
+<section id="con" hidden><div></div></section>
+<div id="hint" hidden></div><div class="card" id="card" hidden></div><div class="chips" id="chips"></div></main>
+<script src="site.js"></script></body></html>
